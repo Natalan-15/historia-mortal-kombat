@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mortal Kombat</title>
+
+    <link rel="stylesheet" href="css_Style.css">
+
+    </head>
+
+    <body>
+
+        <!-- sonido finish him -->
+        <audio id="finishSound">
+        <source src="Finish_Him.mp3">
+        </audio>
+
+        <header>
+            <h1>MORTAL KOMBAT</h1>
+            <p>La historia del famoso Mortal Kombat</p>
+        </header>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#creadores">Creadores</a>
+            <a href="#desarrollo">Desarrollo</a>
+            <a href="#impacto">Impacto</a>
+        </nav>
+
+        <button onclick="finishHim()" class="finish">FINISH HIM</button>
+        <section id="inicio">
+
+            <div class="card">
+
+                <h2>El nacimiento del juego</h2>
+                <img src="Portada.jpg">
+                <p>
+                Mortal Kombat fue lanzado en 1992 para máquinas arcade y rápidamente llamó 
+                la atención de los jugadores por su estilo diferente. 
+                A diferencia de otros juegos de pelea de la época, los personajes parecían más reales porque 
+                estaban basados en actores verdaderos. Esto hizo que el juego se sintiera más intenso y diferente.
+                </p>
+                <p>
+                Además, el juego incluía movimientos especiales únicos para cada personaje y los famosos ataques 
+                finales llamados Fatalities, que se convirtieron en una de las características más reconocidas del juego. 
+                Estas mecánicas hicieron que Mortal Kombat se volviera muy popular en los arcades.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="creadores">
+
+            <div class="card">
+                <h2>Los creadores</h2>
+                <img src="Creacion.jpg">
+                <p>
+                Ed Boon era programador y John Tobias era diseñador y artista. 
+                Ambos trabajaban en la empresa Midway Games y decidieron crear un juego de pelea que se 
+                diferenciara de otros títulos populares del momento.
+                </p>
+                <p>
+                Una de sus ideas más innovadoras fue usar actores reales para capturar movimientos de pelea. 
+                Para hacerlo, grababan a los actores realizando diferentes ataques y luego convertían esas 
+                    imágenes en animaciones digitales para el juego.
+                </p>
+            </div>
+
+        </section>
+
+        <section id="desarrollo">
+
+            <div class="card">
+
+                <h2>El desarrollo del juego</h2>
+                <img src="Juego.jpg">
+                <p>
+                El desarrollo del juego tomó varios meses y el equipo tuvo que experimentar con 
+                nuevas técnicas para lograr el estilo visual que querían. En lugar de dibujar personajes 
+                como en otros juegos, usaron fotografías digitalizadas de personas reales.
+                </p>
+                <p>
+                Esto permitió que los personajes tuvieran movimientos más naturales. Aunque hoy en día 
+                esta técnica parece simple, en ese momento fue algo bastante innovador en la industria de los videojuegos.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="impacto">
+
+            <div class="card">
+
+                <h2>Impacto en los videojuegos</h2>
+                <img src="M_Arcade.jpg">
+                <p>
+                El éxito de Mortal Kombat fue enorme, pero también generó polémica por su 
+                nivel de violencia. Algunas personas pensaban que el juego era demasiado violento para los niños.
+                </p>
+                <p>
+                Debido a esta controversia, en Estados Unidos se creó un sistema de clasificación para 
+                videojuegos que indica la edad recomendada para jugar cada título. A pesar de las críticas, 
+                Mortal Kombat se convirtió en una de las sagas de peleas más famosas de la historia.
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Todos los derechos reservados a NATALAN.INC
+        </footer>
+
+        <script>
+            function finishHim(){
+            document.getElementById("finishSound").play();
+            alert("FATALITY!");
+        }
+        </script>
+
+    </body>
+</html>
